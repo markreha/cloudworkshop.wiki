@@ -1,6 +1,9 @@
-# My menu
+# Menu
 * [Home][home]
-* [Technical Documentation][techdocs]
+* Technical Documentation
+  * [Getting Started][started]
+  * [IoT Pi App][piapp]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Home
-[techdocs]: https://github.com/markreha/cloudworkshop/wiki/getting-started
+[started]: https://github.com/markreha/cloudworkshop/wiki/getting-started
+[piapp]: https://github.com/markreha/cloudworkshop/wiki/iot-pi-app
