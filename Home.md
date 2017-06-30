@@ -1,1 +1,1 @@
-Welcome to the cloudworkshop wiki!
+Welcome to the GCU Cloud Workshop Project wiki!
