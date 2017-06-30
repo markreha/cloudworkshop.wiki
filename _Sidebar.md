@@ -6,4 +6,4 @@
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Home
 [started]: https://github.com/markreha/cloudworkshop/wiki/getting-started
-[piapp]: https://github.com/markreha/cloudworkshop/wiki/iot-pi-app
+[piapp]: https://github.com/markreha/cloudworkshop/wiki/iot-device-app
