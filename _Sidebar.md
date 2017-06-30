@@ -1,6 +1,6 @@
 # Menu
 * [Home][home]
-* Technical Documentation
+* [Technical Documentation][started]
   * [Getting Started][started]
   * [IoT Pi App][piapp]
 
