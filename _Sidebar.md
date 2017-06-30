@@ -2,7 +2,7 @@
 * [Home][home]
 * [Technical Documentation][started]
   * [Getting Started][started]
-  * [IoT Pi App][piapp]
+  * [IoT Device Application][piapp]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Home
 [started]: https://github.com/markreha/cloudworkshop/wiki/getting-started
