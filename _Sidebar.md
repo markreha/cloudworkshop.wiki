@@ -9,9 +9,9 @@
   * [IoT Services App][servicesapp]
   * [IoT Reporting App][reportapp]
 * [Documentation][buildapps]
-  * [REST API][restapi]
-  * [JavaDoc][javadoc]
-  * [PhpDoc][phpdoc]
+  * [Services REST API][restapi]
+  * [Services JavaDoc][javadoc]
+  * [App PhpDoc][phpdoc]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/gcu-cloud-workshop
 [what-you-will-learn]: https://github.com/markreha/cloudworkshop/wiki/what-you-will-learn
