@@ -10,5 +10,5 @@
   * [Build The Apps 2](https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/development/README.md)
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Home
-[started]: https://github.com/markreha/cloudworkshop/wiki/getting-started
+[started]: https://github.com/markreha/cloudworkshop/blob/master/README.md
 [piapp]: https://github.com/markreha/cloudworkshop/wiki/iot-device-application
