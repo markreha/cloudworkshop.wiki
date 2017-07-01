@@ -8,8 +8,8 @@
   * [Build Apps][buildapps]
 * [Documentation][buildapps]
   * [REST API][restapi]
-  * [JavaDoc][buildapps]
-  * [PhpDoc][buildapps]
+  * [JavaDoc][javadoc]
+  * [PhpDoc][phpdoc]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Test
 [started]: https://github.com/markreha/cloudworkshop/blob/master/README.md
@@ -18,3 +18,5 @@
 [reportapp]: https://github.com/markreha/cloudapp/blob/master/README.md
 [buildapps]: https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/development/README.md
 [restapi]: https://markreha.github.io/cloudworkshop/sdk/docs/swagger/
+[javadoc]: https://markreha.github.io/cloudworkshop/sdk/docs/javadoc/
+[phpdoc]: https://markreha.github.io/cloudworkshop/sdk/docs/phpdoc/
