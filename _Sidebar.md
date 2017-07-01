@@ -13,7 +13,7 @@
   * [JavaDoc][javadoc]
   * [PhpDoc][phpdoc]
 
-[home]: https://github.com/markreha/cloudworkshop/wiki/Test
+[home]: https://github.com/markreha/cloudworkshop/wiki/gcu-cloudworkshop
 [started]: https://github.com/markreha/cloudworkshop//blob/master/README.md
 [deviceapp]: https://github.com/markreha/cloudpi/blob/master/README.md
 [servicesapp]: https://github.com/markreha/cloudservices/blob/master/README.md
