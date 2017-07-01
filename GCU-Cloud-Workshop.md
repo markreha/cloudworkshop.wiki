@@ -2,4 +2,5 @@ Welcome to the GCU Cloud Workshop Project wiki!
 
 Use the Side Menu to find what you are looking for.
 
-For the Discussion Forums for this Workshop go [here](https://groups.google.com/forum/embed/?place=forum/gcu-cloud-workshop).
+For Collaboration and Sharing your experience go [here](https://padlet.com/mark_reha/fzmjbw9gvivn).<br/>
+For the Discussion Forums go [here](https://groups.google.com/forum/embed/?place=forum/gcu-cloud-workshop).
