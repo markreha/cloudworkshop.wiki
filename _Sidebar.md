@@ -3,7 +3,7 @@
 * [Technical Documentation][started]
   * [Getting Started][started]
   * [IoT Device Application][piapp]
-  * [Getting Started 2](https://github.com/markreha/cloudworkshop/blob/master/README.md)
+  * [Getting Started 2](../../cloudworkshop/blob/master/README.md)
   * [IoT Device App 2](https://github.com/markreha/cloudpi/blob/master/README.md)
   * [IoT Services App 2](https://github.com/markreha/cloudservices/blob/master/README.md)
   * [IoT Reporting App 2](https://github.com/markreha/cloudapp/blob/master/README.md)
