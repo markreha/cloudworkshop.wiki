@@ -6,6 +6,7 @@
   * [IoT Services App][servicesapp]
   * [IoT Reporting App][reportapp]
   * [Build Apps][buildapps]
+* [Documentation][docs]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/Test
 [started]: https://github.com/markreha/cloudworkshop/blob/master/README.md
