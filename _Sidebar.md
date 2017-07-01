@@ -5,7 +5,7 @@
   * [Getting Started][started]
   * [Build the Apps][buildapps]
 * [Reference Apps][started]
-  * [IoT Device Application][deviceapp]
+  * [IoT Device App][deviceapp]
   * [IoT Services App][servicesapp]
   * [IoT Reporting App][reportapp]
 * [Documentation][buildapps]
