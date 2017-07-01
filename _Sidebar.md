@@ -17,4 +17,4 @@
 [servicesapp]: https://github.com/markreha/cloudservices/blob/master/README.md
 [reportapp]: https://github.com/markreha/cloudapp/blob/master/README.md
 [buildapps]: https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/development/README.md
-[restapi]: https://markreha.github.io/cloudworkshop/sdk/docs/development/swagger/
+[restapi]: https://markreha.github.io/cloudworkshop/sdk/docs/swagger/
