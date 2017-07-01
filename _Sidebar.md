@@ -1,6 +1,6 @@
 # Menu
 * [Home][home]
-* [What Will You Learn][[what-you-will-learn]]
+* [What You Will Learn][what-you-will-learn]
 * [SDK][started]
   * [Getting Started][started]
   * [Build Apps][buildapps]
@@ -14,6 +14,7 @@
   * [PhpDoc][phpdoc]
 
 [home]: https://github.com/markreha/cloudworkshop/wiki/gcu-cloud-workshop
+[what-you-will-learn]: https://github.com/markreha/cloudworkshop/wiki/what-you-will-learn
 [started]: https://github.com/markreha/cloudworkshop//blob/master/README.md
 [deviceapp]: https://github.com/markreha/cloudpi/blob/master/README.md
 [servicesapp]: https://github.com/markreha/cloudservices/blob/master/README.md
