@@ -1,6 +1,6 @@
 # Menu
 * [Home][home]
-* [Technical Documentation][started]
+* [SDK][started]
   * [Getting Started][started]
   * [IoT Device Application][deviceapp]
   * [IoT Services App][servicesapp]
