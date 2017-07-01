@@ -1,6 +1,6 @@
 # Menu
 * [Home][home]
-* [What Will You Learn][what-you-will-learn]
+* [What Will You Learn][[what-you-will-learn]]
 * [SDK][started]
   * [Getting Started][started]
   * [Build Apps][buildapps]
