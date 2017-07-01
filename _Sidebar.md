@@ -1,6 +1,6 @@
 # Menu
 * [Home][home]
-* [SDK][started]
+* [Using the SDK][started]
   * [Getting Started][started]
   * [IoT Device Application][deviceapp]
   * [IoT Services App][servicesapp]
