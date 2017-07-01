@@ -1,1 +1,1 @@
-Copyright @2017 Grand Canyon University
+<center>Copyright @2017 Grand Canyon University</center>
