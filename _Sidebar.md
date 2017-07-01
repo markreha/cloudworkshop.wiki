@@ -3,7 +3,7 @@
 * [What You Will Learn][what-you-will-learn]
 * [SDK][started]
   * [Getting Started][started]
-  * [Build Apps][buildapps]
+  * [Build the Apps][buildapps]
 * [Reference Apps][started]
   * [IoT Device Application][deviceapp]
   * [IoT Services App][servicesapp]
