@@ -1,1 +1,1 @@
-<center>Copyright @2017 Grand Canyon University</center>
+<div align=center>Copyright @2017 Grand Canyon University</div>
