@@ -1,3 +1,5 @@
+# GCU Cloud Workshop
+
 Welcome to the GCU Cloud Workshop Project wiki!
 
 Use the Side Menu to find what you are looking for.
