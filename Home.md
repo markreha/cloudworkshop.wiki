@@ -1,4 +1,6 @@
-# GCU Cloud Workshop![](https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/architecture/images/logo.png)
+![](https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/architecture/images/logo.png)
+# GCU Cloud Workshop
+![](https://github.com/markreha/cloudworkshop/blob/master/sdk/docs/architecture/images/logo.png)
 
 Welcome to the GCU Cloud Workshop Project wiki!
 
