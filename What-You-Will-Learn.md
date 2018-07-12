@@ -1,4 +1,4 @@
-The Cloud Workshop is an extension to a number of classes that are part of GCU's BS in Computer Programming. The following summarizes a few of the technical areas that will be new and will provide a new learning experience.
+The Cloud Workshop is an extension to a number of classes that I teach. The following summarizes a few of the technical areas that will be new and will provide a new learning experience.
 
 * Spring Framework (Core, Security, JDBC) - An alternative stack to Java EE.
 * Maven - A Build and Dependency Mgmt. Tool.
