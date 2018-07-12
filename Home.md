@@ -1,5 +1,5 @@
 # GCU Cloud Workshop
-![GCU Logo][logo] ******Welcome to the GCU Cloud Workshop Project wiki!****** ![GCU Logo][logo]
+![GCU Logo][logo] ******Welcome to the the Cloud Workshop Project wiki!****** ![GCU Logo][logo]
 
 Use the Side Menu to find what you are looking for.
 
