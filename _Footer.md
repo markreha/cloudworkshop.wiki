@@ -1,1 +1,1 @@
-<div align=center>Copyright @2017 Grand Canyon University</div>
+<div align=center>Copyright @2020 On The Edge Software Consulting</div>
